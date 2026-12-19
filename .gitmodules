@@ -1,3 +1,6 @@
 [submodule "pcb_multisensor-fusion-module"]
 	path = pcb_multisensor-fusion-module
 	url = git@github.com:hardwareHackathon4-0-pcbCupid/pcb_multisensor-fusion-module.git
+[submodule "code_multisensor_fusion_module"]
+	path = code_multisensor_fusion_module
+	url = https://github.com/hardwareHackathon4-0-pcbCupid/code_multisensor_fusion_module
